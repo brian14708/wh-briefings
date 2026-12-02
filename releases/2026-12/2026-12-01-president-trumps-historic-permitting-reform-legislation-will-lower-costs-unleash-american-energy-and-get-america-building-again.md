@@ -1,5 +1,6 @@
 ---
 date: '2026-12-01'
+modified_time: 2026-12-01 21:11:49-05:00
 published_time: 2026-12-01 12:09:04-05:00
 source_url: https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/
 tags: releases
@@ -42,7 +43,7 @@ American families. Upon enactment, BAAJA will be the single most
 powerful accountability measure imposed upon data centers in American
 history.
 
-**GETS AMERICA BUILDING AGAIN: **BAAJA** **Gives businesses the
+**GETS AMERICA BUILDING AGAIN: **BAAJA** **gives businesses the
 certainty to invest and build in the United States, unlocking over[ $1
 trillion in infrastructure
 projects](https://www.mckinsey.com/industries/public-sector/our-insights/federal-permittings-uneven-economic-impact-and-what-companies-can-do-about-it) awaiting
