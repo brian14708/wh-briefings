@@ -1,6 +1,6 @@
 ---
 date: '2026-12-04'
-modified_time: 2026-12-04 20:40:32-05:00
+modified_time: 2026-12-09 17:47:03-05:00
 published_time: 2026-12-04 20:40:31-05:00
 source_url: https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/
 tags: presidential-actions
@@ -8,6 +8,8 @@ title: RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE L
   OF AMERICAN ICON JOHN WAYNE
 ---
  
+Executive Order 14440
+
 By the authority vested in me as President by the Constitution and the
 laws of the United States of America, including 16 U.S.C. 473, it is
 hereby ordered:
@@ -49,3 +51,10 @@ entities, its officers, employees, or agents, or any other person.
 Department of Agriculture.
 
                               DONALD J. TRUMP
+
+<a
+href="https://www.whitehouse.gov/wp-content/uploads/2026/12/eo-14440.pdf"
+id="wp-block-file--media-ea23551e-22a8-48d3-884c-0e072c927457">eo-14440</a><a
+href="https://www.whitehouse.gov/wp-content/uploads/2026/12/eo-14440.pdf"
+aria-describedby="wp-block-file--media-ea23551e-22a8-48d3-884c-0e072c927457"
+download="">Download</a>
