@@ -1,6 +1,6 @@
 ---
 date: '2026-12-10'
-modified_time: 2026-12-10 16:28:30-05:00
+modified_time: 2026-12-11 16:28:25-05:00
 published_time: 2026-12-10 16:28:29-05:00
 source_url: https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/
 tags: presidential-actions
