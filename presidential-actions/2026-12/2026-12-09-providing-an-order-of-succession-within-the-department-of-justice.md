@@ -1,12 +1,14 @@
 ---
 date: '2026-12-09'
-modified_time: 2026-12-09 16:07:54-05:00
+modified_time: 2026-12-12 17:49:34-05:00
 published_time: 2026-12-09 16:07:53-05:00
 source_url: https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/
 tags: presidential-actions
 title: Providing An Order Of Succession Within The Department of Justice
 ---
  
+Executive Order 14441
+
 By the authority vested in me as President by the Constitution and the
 laws of the United States of America, including the Federal Vacancies
 Reform Act of 1998, 5 U.S.C. 3345 *et seq*. (the “Act”), it is hereby
@@ -97,3 +99,10 @@ entities, its officers, employees, or agents, or any other person.
                             
 
 DONALD J. TRUMP
+
+<a
+href="https://www.whitehouse.gov/wp-content/uploads/2026/12/eo-14441.pdf"
+id="wp-block-file--media-fe7fa5c3-b7ec-45bd-b95c-7934c8ab5509">eo-14441</a><a
+href="https://www.whitehouse.gov/wp-content/uploads/2026/12/eo-14441.pdf"
+aria-describedby="wp-block-file--media-fe7fa5c3-b7ec-45bd-b95c-7934c8ab5509"
+download="">Download</a>
