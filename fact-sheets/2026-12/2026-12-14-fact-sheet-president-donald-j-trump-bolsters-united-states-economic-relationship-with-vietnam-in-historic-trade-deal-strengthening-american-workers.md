@@ -1,6 +1,6 @@
 ---
 date: '2026-12-14'
-modified_time: 2026-12-14 15:57:43-05:00
+modified_time: 2026-12-15 09:50:59-05:00
 published_time: 2026-12-14 15:57:40-05:00
 source_url: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/
 tags: fact-sheets
@@ -32,16 +32,16 @@ trade deal, once finalized, Vietnam will:
 - Remove barriers for U.S. digital trade and services exporters. 
 
 **SECURING HISTORIC DEALS WITH VIETNAM:**  The two leaders also
-announced landmark deals worth over $19 billion that will strengthen the
-U.S.-Vietnam Comprehensive Strategic Partnership and support American
-companies and workers. 
+announced landmark deals worth nearly $20 billion that will strengthen
+the U.S.-Vietnam Comprehensive Strategic Partnership and support
+American companies and workers. 
 
 - Boeing finalized a $13.2 billion sale to Sun PhuQuoc Airways for up to
   20 Boeing 777-9 aircraft, supporting 51,400 U.S. manufacturing jobs. 
-- U.S. company CFM International, headquartered in Ohio, secured a $2.1
-  billion deal with Vietnam Airlines for spare engines and engine
-  support for the airline’s Boeing 737 MAX fleet, supporting over 8,300
-  American jobs. 
+- U.S. company CFM International, headquartered in Ohio, secured a
+  multi-billion-dollar deal with Vietnam Airlines for spare engines and
+  engine support for the airline’s Boeing 737 MAX fleet, supporting over
+  8,300 American jobs. 
 - U.S. company Pratt & Whitney secured nearly $500 million in an engine
   repair service contract for Vietnam Airlines’ fleet, supporting nearly
   1,760 U.S. jobs. 

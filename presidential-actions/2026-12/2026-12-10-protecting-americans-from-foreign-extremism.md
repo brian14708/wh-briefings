@@ -1,12 +1,14 @@
 ---
 date: '2026-12-10'
-modified_time: 2026-12-11 16:28:25-05:00
+modified_time: 2026-12-15 17:50:46-05:00
 published_time: 2026-12-10 16:28:29-05:00
 source_url: https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/
 tags: presidential-actions
 title: Protecting Americans from Foreign Extremism
 ---
  
+Executive Order 14442
+
 By the authority vested in me as President by the Constitution and the
 laws of the United States of America, it is hereby ordered:
 
@@ -128,3 +130,10 @@ DONALD J. TRUMP
 THE WHITE HOUSE,
 
 December 9, 2026.
+
+<a
+href="https://www.whitehouse.gov/wp-content/uploads/2026/12/eo-14442.pdf"
+id="wp-block-file--media-a1cf979b-49ff-4ef2-a1d5-15cf709c82de">eo-14442</a><a
+href="https://www.whitehouse.gov/wp-content/uploads/2026/12/eo-14442.pdf"
+aria-describedby="wp-block-file--media-a1cf979b-49ff-4ef2-a1d5-15cf709c82de"
+download="">Download</a>
