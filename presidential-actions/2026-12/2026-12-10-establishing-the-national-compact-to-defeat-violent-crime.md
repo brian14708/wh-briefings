@@ -1,12 +1,14 @@
 ---
 date: '2026-12-10'
-modified_time: 2026-12-10 11:14:52-05:00
+modified_time: 2026-12-16 17:51:30-05:00
 published_time: 2026-12-10 11:14:28-05:00
 source_url: https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/
 tags: presidential-actions
 title: Establishing the National Compact to Defeat Violent Crime
 ---
  
+Executive Order 14443
+
 By the authority vested in me as President by the Constitution and the
 laws of the United States of America, it is hereby ordered:
 
@@ -183,3 +185,10 @@ DONALD J. TRUMP
 THE WHITE HOUSE,
 
 December 10, 2026.
+
+<a
+href="https://www.whitehouse.gov/wp-content/uploads/2026/12/eo-14443.pdf"
+id="wp-block-file--media-89b53cd6-fa25-431e-ad82-410552565252">eo-14443</a><a
+href="https://www.whitehouse.gov/wp-content/uploads/2026/12/eo-14443.pdf"
+aria-describedby="wp-block-file--media-89b53cd6-fa25-431e-ad82-410552565252"
+download="">Download</a>
