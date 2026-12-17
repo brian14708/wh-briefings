@@ -1,6 +1,6 @@
 ---
 date: '2026-12-16'
-modified_time: 2026-12-16 23:58:37-05:00
+modified_time: 2026-12-17 11:45:19-05:00
 published_time: 2026-12-16 23:58:36-05:00
 source_url: https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/
 tags: briefings-statements
@@ -176,6 +176,9 @@ victims and witnesses.
 For these reasons, I cannot support the Epstein Files Transparency Act
 II. Therefore, it is my duty to return H.R. 185 to the House of
 Representatives without my approval.
+
+[H.R. 185 Veto
+Message](https://www.whitehouse.gov/wp-content/uploads/2026/12/2026HR185Veto.msg_.final_.rel_.docx)
 
                               DONALD J. TRUMP
 
