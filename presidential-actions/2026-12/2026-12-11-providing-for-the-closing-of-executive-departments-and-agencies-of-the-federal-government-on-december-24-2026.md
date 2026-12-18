@@ -1,6 +1,6 @@
 ---
 date: '2026-12-11'
-modified_time: 2026-12-11 16:27:40-05:00
+modified_time: 2026-12-17 17:52:43-05:00
 published_time: 2026-12-11 16:27:29-05:00
 source_url: https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/
 tags: presidential-actions
@@ -8,6 +8,8 @@ title: Providing for the Closing of Executive Departments and Agencies of the Fe
   Government on December 24, 2026
 ---
  
+Executive Order 14444
+
 By the authority vested in me as President by the Constitution and the
 laws of the United States of America, it is hereby ordered:
 
@@ -64,3 +66,10 @@ DONALD J. TRUMP
 THE WHITE HOUSE,
 
     December 11, 2026.
+
+<a
+href="https://www.whitehouse.gov/wp-content/uploads/2026/12/eo-14444.pdf"
+id="wp-block-file--media-0ca40412-280c-4572-b4b7-424b420bb459">eo-14444</a><a
+href="https://www.whitehouse.gov/wp-content/uploads/2026/12/eo-14444.pdf"
+aria-describedby="wp-block-file--media-0ca40412-280c-4572-b4b7-424b420bb459"
+download="">Download</a>
