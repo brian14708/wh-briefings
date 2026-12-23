@@ -1,6 +1,6 @@
 ---
 date: '2026-12-21'
-modified_time: 2026-12-21 16:29:21-05:00
+modified_time: 2026-12-22 19:46:04-05:00
 published_time: 2026-12-21 16:29:20-05:00
 source_url: https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/
 tags: presidential-actions
@@ -262,5 +262,7 @@ IN WITNESS WHEREOF, I have hereunto set my hand this twenty-first day of
 December, in the year of our Lord two thousand twenty-six, and of the
 Independence of the United States of America the two hundred and
 fifty-first.
+
+[Annex](https://www.whitehouse.gov/wp-content/uploads/2026/12/Anthracite-Coal-Annex-12.18-Staff-Sec.pdf)
 
                               DONALD J. TRUMP
