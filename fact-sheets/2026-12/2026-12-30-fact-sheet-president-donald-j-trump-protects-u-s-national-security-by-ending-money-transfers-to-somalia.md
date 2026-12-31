@@ -1,6 +1,6 @@
 ---
 date: '2026-12-30'
-modified_time: 2026-12-30 21:15:36-05:00
+modified_time: 2026-12-31 08:02:52-05:00
 published_time: 2026-12-30 21:15:35-05:00
 source_url: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/
 tags: fact-sheets
