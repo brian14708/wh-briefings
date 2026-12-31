@@ -1,6 +1,6 @@
 ---
 date: '2026-12-28'
-modified_time: 2026-12-28 13:54:34-05:00
+modified_time: 2026-12-31 17:20:02-05:00
 published_time: 2026-12-28 13:54:33-05:00
 source_url: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/
 tags: fact-sheets
@@ -75,7 +75,7 @@ critical infrastructure, and commercial shipping lanes.
   Canal—and preventing hostile foreign powers from threatening American
   security.
 
-**CUBA’s COMMUNIST REGIME HAS BECOME A STAGING GROUND FOR AMERICA’S
+**CUBA’S COMMUNIST REGIME HAS BECOME A STAGING GROUND FOR AMERICA’S
 FOREIGN ADVERSARIES: **The Cuban communist regime has turned the island
 into a strategic foothold for America’s greatest foreign adversaries,
 providing intelligence access, military cooperation, and a platform to

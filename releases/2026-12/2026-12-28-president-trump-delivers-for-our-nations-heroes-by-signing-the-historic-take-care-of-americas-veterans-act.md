@@ -1,11 +1,11 @@
 ---
 date: '2026-12-28'
-modified_time: 2026-12-28 12:19:18-05:00
+modified_time: 2026-12-31 16:28:52-05:00
 published_time: 2026-12-28 12:19:17-05:00
 source_url: https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/
 tags: releases
-title: "President Trump Delivers for Our Nation\u2019s Heroes By Signing The Historic\
-  \ Take Care of America\u2019s Veteran\u2019s Act"
+title: "President Trump Delivers for Our Nation\u2019s Heroes by Signing the Historic\
+  \ Take Care of America\u2019s Veterans Act"
 ---
  
 Today, President Donald J. Trump signed the [**Major Richard Star Take
